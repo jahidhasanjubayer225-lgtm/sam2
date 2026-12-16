@@ -1,4 +1,4 @@
-# SAM 2: Segment Anything in Images and Videos
+https://www.facebook.com/share/1CQiE4TUKQ/ 2: Segment Anything in Images and Videos
 
 **[AI at Meta, FAIR](https://ai.meta.com/research/)**
 
